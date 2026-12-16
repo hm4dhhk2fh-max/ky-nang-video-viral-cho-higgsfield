@@ -62,6 +62,8 @@ def main():
     ap.add_argument("--mix", type=float, default=1.0,
                     help="tỉ lệ AI so với phóng to bicubic (1 = 100%% AI; 0.6 = giữ kết cấu gốc hơn)")
     ap.add_argument("--target", default="auto", help="auto (4K theo chiều video) | WxH | none (giữ x4)")
+    ap.add_argument("--start", type=float, default=0, help="bắt đầu từ giây thứ N (chạy theo đoạn)")
+    ap.add_argument("--no-audio", action="store_true", help="không ghép âm thanh (khi chạy theo đoạn)")
     ap.add_argument("--seconds", type=float, default=0, help="chỉ xử lý N giây đầu (chạy thử)")
     ap.add_argument("--crf", type=int, default=16)
     ap.add_argument("--threads", type=int, default=0)
@@ -95,13 +97,13 @@ def main():
     if a.seconds:
         n = int(a.seconds * fps)
 
-    dec = ["ffmpeg", "-v", "error", "-i", a.input]
+    dec = ["ffmpeg", "-v", "error"] + (["-ss", str(a.start)] if a.start else []) + ["-i", a.input]
     if a.seconds:
         dec += ["-t", str(a.seconds)]
     dec += ["-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
     vf = f"scale={tw}:{th}:flags=lanczos,format=yuv420p" if (tw, th) != (ow, oh) else "format=yuv420p"
     enc = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{ow}x{oh}",
-           "-r", f"{fps}", "-i", "-", "-i", a.input, "-map", "0:v", "-map", "1:a?", "-vf", vf,
+           "-r", f"{fps}", "-i", "-"] + ([] if a.no_audio else ["-i", a.input, "-map", "0:v", "-map", "1:a?"]) + ["-vf", vf,
            "-c:v", "libx264", "-preset", "slow", "-crf", str(a.crf), "-c:a", "copy", "-shortest"]
     if a.seconds:
         enc += ["-t", str(a.seconds)]
