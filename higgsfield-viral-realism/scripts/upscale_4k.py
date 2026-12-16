@@ -66,6 +66,7 @@ def main():
     ap.add_argument("--no-audio", action="store_true", help="không ghép âm thanh (khi chạy theo đoạn)")
     ap.add_argument("--seconds", type=float, default=0, help="chỉ xử lý N giây đầu (chạy thử)")
     ap.add_argument("--crf", type=int, default=16)
+    ap.add_argument("--preset", default="slow", help="preset x264 (veryfast cho bản trung gian)")
     ap.add_argument("--threads", type=int, default=0)
     a = ap.parse_args()
 
@@ -104,7 +105,7 @@ def main():
     vf = f"scale={tw}:{th}:flags=lanczos,format=yuv420p" if (tw, th) != (ow, oh) else "format=yuv420p"
     enc = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{ow}x{oh}",
            "-r", f"{fps}", "-i", "-"] + ([] if a.no_audio else ["-i", a.input, "-map", "0:v", "-map", "1:a?"]) + ["-vf", vf,
-           "-c:v", "libx264", "-preset", "slow", "-crf", str(a.crf), "-c:a", "copy", "-shortest"]
+           "-c:v", "libx264", "-preset", a.preset, "-crf", str(a.crf), "-c:a", "copy", "-shortest"]
     if a.seconds:
         enc += ["-t", str(a.seconds)]
     enc += ["-movflags", "+faststart", a.o]
