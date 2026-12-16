@@ -10,6 +10,8 @@ Kỹ năng (Claude skill) và công cụ hỗ trợ làm video AI **chân thật
 | `higgsfield-viral-realism/references/` | Bộ từ khoá realism, các format video viral + checklist trước khi đăng |
 | `higgsfield-viral-realism/scripts/hf_post.py` | Công cụ hậu kỳ (chỉ cần ffmpeg): soát khung hình, lấy khung cuối nối cảnh, ghép có chuyển cảnh, chỉnh màu điện ảnh + hạt phim + chuẩn âm lượng -14 LUFS, gắn phụ đề |
 | `phim/` | Kịch bản + prompt mẫu: "Thái Tử Đeo Kính" (30s) và "Thái Tử Xuất Chinh" (2 phút, 4 đoạn × 30s) |
+| `CONG-CU.md` | **Bộ skill & công cụ điện ảnh AI hàng đầu đã chọn lọc**: đạo diễn AI, Seedance 2.5, dựng/hậu kỳ, upscale, phần mềm chuyên nghiệp, quy trình đề xuất |
+| `scripts/cai-dat-skill.sh` | Cài một lệnh tất cả skill đã chọn vào `~/.claude/skills` (tải bản gốc, giữ giấy phép) |
 
 ## Cài skill
 
