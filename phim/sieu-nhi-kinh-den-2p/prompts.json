@@ -1,0 +1,84 @@
+{
+ "requests": [
+  {
+   "index": 1,
+   "params": {
+    "model": "auto",
+    "prompt": "References: @Image 1 defines the little boy's face, hair and his superhero costume (midnight-navy quilted suit with orange piping, orange breath-puff chest emblem, orange rubber boots, cream baby-blanket cape with a frayed corner and a tiny embroidered star, small black round kid sunglasses). Do not use the image background. @Image 2 defines only his face; do not use its clothing or background. Character: a real Vietnamese boy about 3 years old, round face, chubby cheeks, short spiky black hair with shaved sides, small button nose, retaining real fine pores and skin texture. Keep his face identical to @Image 1 and @Image 2 in every shot. [Summary] Vietnamese family superhero short, part 1 of 4: a meteor alarm at night in a Ho Chi Minh City apartment, a toddler becomes a superhero and launches into the sky. [0-5s] Cozy small apartment living room at night. A TV shows live news footage of a huge burning meteor approaching Earth; a red alarm light on the TV pulses across the wall. The boy in striped cotton pajamas sits on a low plastic stool; his young Vietnamese mother beside him blows on a spoon of hot rice porridge, white steam curling. <Emergency alarm beeps from the TV> The mother says softly in Southern Vietnamese: {Để mẹ thổi cho nguội nha con.} End state: steam rising from the spoon. [5-12s] The window glass starts to vibrate, the porridge bowl rattles on the table, an orange glow sweeps across the room from outside. The boy turns to the window, the spoon stops halfway, his eyes widen and his lips press together. Slow push-in on his face. <Low rumble, glass rattling> End state: his face lit orange. [12-20s] He slides off the stool, pulls the cream baby blanket from the sofa, picks up the small black sunglasses from the table and puts them on. Close-up of the glasses sliding onto his nose. <A crisp click> (Low strings begin) End state: the boy in sunglasses holding the blanket. [20-30s] Cut to the apartment rooftop: the boy now wears the full navy superhero suit from @Image 1, the blanket knotted at his neck as a cape. Low-angle shot: he looks up at an orange streak of fire across the night sky over the city skyline, bends his knees and launches straight up, a ring of dust bursting on the rooftop, the cape snapping in the wind. He says in a determined toddler voice: {Để con!} <Wind tearing> (Drums and brass swell) End state: a tiny figure shooting up into the night sky. Global: vertical 9:16, Hollywood family superhero film look, anamorphic-style shallow depth of field, real physical textures (fabric, metal, glass, steam, fire, dust) obeying real-world physics, natural skin, light film grain. Original orchestral score where marked in ( ). Prohibitions: no subtitles, no on-screen text, no logos, no blood, no injuries, no destroyed buildings, no extra children cloned into the frame, no adult-like face on the boy, no limb distortion, prohibit rigid cutting, prohibit objects appearing out of thin air.",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "value": "469245ca-4d08-44ed-ad25-9746183cffde",
+      "role": "image"
+     },
+     {
+      "value": "7c53458d-43da-4e86-ba6a-e2923543d0d8",
+      "role": "image"
+     }
+    ]
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "auto",
+    "prompt": "References: @Image 1 defines the little boy's face, hair and his superhero costume (midnight-navy quilted suit with orange piping, orange breath-puff chest emblem, orange rubber boots, cream baby-blanket cape with a frayed corner and a tiny embroidered star, small black round kid sunglasses). Do not use the image background. @Image 2 defines only his face; do not use its clothing or background. Character: a real Vietnamese boy about 3 years old, round face, chubby cheeks, short spiky black hair with shaved sides, small button nose, retaining real fine pores and skin texture. Keep his face identical to @Image 1 and @Image 2 in every shot. [Summary] Part 2 of 4: the toddler superhero in the navy suit from @Image 1 flies over Ho Chi Minh City at night and rises into space to face the meteor. [0-8s] Tracking shot alongside the boy as he flies between glowing skyscrapers, cape flapping. Below, a street packed with motorbikes; riders look up and raise their phones, screens lighting their faces; a little girl on her father's shoulders waves at him. <Honking, distant cheering> (Heroic march theme) End state: the boy passes the tallest tower. [8-16s] He climbs through thick clouds, the blanket cape whipping, frost forming on the edges of his sunglasses, his cheeks puffed against the cold wind. He flies past an airliner window; inside, a passenger's jaw drops. <Wind howl, jet engine roar> End state: he bursts out above the cloud layer. [16-24s] Wide shot: he rises into the stratosphere, the curvature of the Earth glowing blue below, the sky turning black, stars appearing. (The music thins out to a single held note) End state: the boy small against black space. [24-30s] He turns his head. Reverse shot: a gigantic burning meteor fills the whole frame, glowing orange cracks in black rock, trailing fire, heading toward Earth; the boy's tiny silhouette in front of it. Total silence, then <a deep rumbling roar>. End state: the boy facing the meteor. Global: vertical 9:16, Hollywood family superhero film look, anamorphic-style shallow depth of field, real physical textures (fabric, metal, glass, steam, fire, dust) obeying real-world physics, natural skin, light film grain. Original orchestral score where marked in ( ). Prohibitions: no subtitles, no on-screen text, no logos, no blood, no injuries, no destroyed buildings, no extra children cloned into the frame, no adult-like face on the boy, no limb distortion, prohibit rigid cutting, prohibit objects appearing out of thin air.",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "value": "469245ca-4d08-44ed-ad25-9746183cffde",
+      "role": "image"
+     },
+     {
+      "value": "7c53458d-43da-4e86-ba6a-e2923543d0d8",
+      "role": "image"
+     }
+    ]
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "auto",
+    "prompt": "References: @Image 1 defines the little boy's face, hair and his superhero costume (midnight-navy quilted suit with orange piping, orange breath-puff chest emblem, orange rubber boots, cream baby-blanket cape with a frayed corner and a tiny embroidered star, small black round kid sunglasses). Do not use the image background. @Image 2 defines only his face; do not use its clothing or background. Character: a real Vietnamese boy about 3 years old, round face, chubby cheeks, short spiky black hair with shaved sides, small button nose, retaining real fine pores and skin texture. Keep his face identical to @Image 1 and @Image 2 in every shot. [Summary] Part 3 of 4: in space above Earth, the toddler superhero cannot push the meteor away, then saves the world by blowing on it the way his mother cools his porridge. [0-8s] The boy flies into the meteor and presses both small palms against the glowing rock; his orange boots slide backward, his arms tremble; the meteor keeps coming, Earth below. <Grinding rock rumble> (Tense strings) End state: he is being pushed back. [8-14s] Close-up: the frayed edge of the blanket cape smokes, his lower lip trembles, the sunglasses slip down his nose. He glances down at the city lights on the night side of Earth. (Music fades out) End state: his eyes on Earth. [14-18s] Silence. Extreme close-up: he pushes the sunglasses back up with one finger, takes a deep breath, and puffs his cheeks up big and round. Only the sound of his inhale. End state: cheeks fully puffed. [18-25s] He blows a long breath: {Phùùù}. A shimmering icy wind visibly swirls out of his mouth and wraps around the meteor; its fire dims and goes out, the orange cracks cool to grey, frost spreads across the rock surface. <Hissing of fire going out> (A choir rises) End state: a cold grey frosted meteor. [25-30s] The meteor cracks softly and dissolves into thousands of glittering harmless sparkles drifting away like snow. The boy floats in the middle of the sparkles and grins wide. <Wind-chime tinkling> End state: the boy grinning inside a cloud of sparkles. Global: vertical 9:16, Hollywood family superhero film look, anamorphic-style shallow depth of field, real physical textures (fabric, metal, glass, steam, fire, dust) obeying real-world physics, natural skin, light film grain. Original orchestral score where marked in ( ). Prohibitions: no subtitles, no on-screen text, no logos, no blood, no injuries, no destroyed buildings, no extra children cloned into the frame, no adult-like face on the boy, no limb distortion, prohibit rigid cutting, prohibit objects appearing out of thin air.",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "value": "469245ca-4d08-44ed-ad25-9746183cffde",
+      "role": "image"
+     },
+     {
+      "value": "7c53458d-43da-4e86-ba6a-e2923543d0d8",
+      "role": "image"
+     }
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "auto",
+    "prompt": "References: @Image 1 defines the little boy's face, hair and his superhero costume (midnight-navy quilted suit with orange piping, orange breath-puff chest emblem, orange rubber boots, cream baby-blanket cape with a frayed corner and a tiny embroidered star, small black round kid sunglasses). Do not use the image background. @Image 2 defines only his face; do not use its clothing or background. Character: a real Vietnamese boy about 3 years old, round face, chubby cheeks, short spiky black hair with shaved sides, small button nose, retaining real fine pores and skin texture. Keep his face identical to @Image 1 and @Image 2 in every shot. [Summary] Part 4 of 4: shooting stars over Ho Chi Minh City, the toddler superhero comes home at dawn and blows on his porridge. [0-8s] Night sky over Ho Chi Minh City filled with hundreds of gentle shooting stars; crowds on the streets and rooftops cheer with their arms up, light flickering across their faces; the same little girl on her father's shoulders points up and laughs. <Crowd cheering> (Main heroic theme returns) End state: the sky full of streaks. [8-16s] Dawn, soft pink light. The boy in the navy suit from @Image 1 lands gently on the apartment balcony, toes touching first, the blanket cape settling over his shoulders. He yawns big. <Morning birds, distant scooters> End state: the boy standing on the balcony. [16-24s] Inside the living room, his mother is staring at the TV showing the shooting stars and does not notice his costume; without looking she hands him the bowl of steaming porridge and says in Southern Vietnamese: {Cháo nóng lắm, để mẹ thổi.} The boy answers quickly: {Để con!} End state: the boy holding the spoon. [24-30s] Close-up: he puffs his cheeks and blows on the spoon; the white steam swirls up and turns into one tiny glittering sparkle that floats upward. He pushes the sunglasses up onto his forehead, looks straight into the camera and gives a big cheeky grin. <A soft 'ting'> (The theme ends on one warm chord) Final frame: his grin with the sunglasses on his forehead and the little sparkle beside his face. Global: vertical 9:16, Hollywood family superhero film look, anamorphic-style shallow depth of field, real physical textures (fabric, metal, glass, steam, fire, dust) obeying real-world physics, natural skin, light film grain. Original orchestral score where marked in ( ). Prohibitions: no subtitles, no on-screen text, no logos, no blood, no injuries, no destroyed buildings, no extra children cloned into the frame, no adult-like face on the boy, no limb distortion, prohibit rigid cutting, prohibit objects appearing out of thin air.",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "value": "469245ca-4d08-44ed-ad25-9746183cffde",
+      "role": "image"
+     },
+     {
+      "value": "7c53458d-43da-4e86-ba6a-e2923543d0d8",
+      "role": "image"
+     }
+    ]
+   }
+  }
+ ]
+}
