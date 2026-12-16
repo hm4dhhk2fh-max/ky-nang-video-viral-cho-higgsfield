@@ -13,3 +13,4 @@ __pycache__/
 # Bí mật
 .env
 .env.*
+*.log
