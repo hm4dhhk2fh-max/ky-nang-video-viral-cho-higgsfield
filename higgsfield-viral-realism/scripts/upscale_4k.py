@@ -102,8 +102,10 @@ def main():
     vf = f"scale={tw}:{th}:flags=lanczos,format=yuv420p" if (tw, th) != (ow, oh) else "format=yuv420p"
     enc = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{ow}x{oh}",
            "-r", f"{fps}", "-i", "-", "-i", a.input, "-map", "0:v", "-map", "1:a?", "-vf", vf,
-           "-c:v", "libx264", "-preset", "slow", "-crf", str(a.crf), "-c:a", "copy", "-shortest",
-           "-movflags", "+faststart", a.o]
+           "-c:v", "libx264", "-preset", "slow", "-crf", str(a.crf), "-c:a", "copy", "-shortest"]
+    if a.seconds:
+        enc += ["-t", str(a.seconds)]
+    enc += ["-movflags", "+faststart", a.o]
     pd = subprocess.Popen(dec, stdout=subprocess.PIPE)
     pe = subprocess.Popen(enc, stdin=subprocess.PIPE)
     fsz = w * h * 3
