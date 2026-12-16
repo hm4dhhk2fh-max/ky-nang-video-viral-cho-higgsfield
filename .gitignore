@@ -1,0 +1,15 @@
+# Ảnh/video có khuôn mặt thật (trẻ em) — giữ ở máy, không đưa lên repo công khai
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.webp
+# Bản đóng gói / build
+*.zip
+dist/
+__pycache__/
+*.pyc
+# Bí mật
+.env
+.env.*
