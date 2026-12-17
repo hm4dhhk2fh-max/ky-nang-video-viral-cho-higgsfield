@@ -1,0 +1,95 @@
+{
+ "character_image": {
+  "model": "auto",
+  "aspect_ratio": "9:16",
+  "medias": [
+   {
+    "value": "7c53458d-43da-4e86-ba6a-e2923543d0d8",
+    "role": "image"
+   }
+  ],
+  "prompt": "Full-body character reference photo of the same little boy as the reference image (keep his face, hair and age exactly: a real Vietnamese boy about 3 years old, round face, chubby cheeks, short spiky black hair with shaved sides), standing and smiling, wearing a child-size white astronaut suit with soft quilted panels and orange trim, a round chest patch showing a red five-point Vietnamese star lantern, chunky white moon boots, small white helmet with a clear bubble visor, helmet held under one arm, holding a small red paper five-point star lantern on a bamboo stick with a lit candle inside. Plain soft light-grey studio background, soft key light, photorealistic, real skin texture, real fabric texture. No text, no logos, no flags, no space agency emblems."
+ },
+ "requests": [
+  {
+   "index": 1,
+   "params": {
+    "model": "auto",
+    "prompt": "References: @Image 1 defines the little boy's face, hair and his astronaut suit (child-size white astronaut suit with soft quilted panels and orange trim, a round chest patch showing a red five-point Vietnamese star lantern, chunky white moon boots, small white helmet with a clear bubble visor). Do not use the image background. @Image 2 defines only his face; do not use its clothing or background. Character: a real Vietnamese boy about 3 years old, round face, chubby cheeks, short spiky black hair with shaved sides, small button nose, retaining real fine pores and skin texture. Keep his face identical to @Image 1 and @Image 2 in every shot. Prop: a small red paper five-point star lantern (đèn ông sao) on a bamboo stick with a tiny real candle flame inside. [Summary] Vietnamese Mid-Autumn family adventure, part 1 of 4: on Mid-Autumn night in a Saigon alley the full moon suddenly goes dark, and a toddler launches in a cardboard rocket that turns real. [0-6s] A narrow Saigon alley at night, children in a line carrying colorful paper lanterns, a huge golden full moon over corrugated rooftops. The boy in striped cotton pajamas holds the red star lantern with its flickering candle, standing beside his young Vietnamese mother. <Distant lion-dance drums, children singing> The mother says softly in Southern Vietnamese: {Trăng hôm nay sáng quá con ha.} End state: the moon glowing above. [6-12s] The moon flickers like a failing light bulb and then goes completely dark. The alley falls into darkness except for the lantern glows. The children look up with open mouths; the tiny candle flame in the boy's star lantern trembles. <A collective gasp, the drums stop> End state: a black sky, the boy's face lit only by his lantern. [12-20s] Inside the small home, the boy pulls an empty cardboard box over his head with a window cut out and a crayon star drawn on it. His father, smiling, wraps silver duct tape around a cardboard rocket as tall as an adult. <Tape ripping> (Gentle strings begin) The boy says in a determined toddler voice: {Con đi thắp lại mặt trăng!} End state: the finished cardboard rocket. [20-30s] On the apartment rooftop, the cardboard rocket shakes; the cardboard peels away in flakes revealing a real glossy white metal rocket. The boy, now in the full white astronaut suit from @Image 1, waves through a round porthole. Flame bursts from the base and the rocket shoots up into the moonless sky while neighbors on balconies look up. The boy counts down: {Ba... hai... một!} <Engine roar> (Brass swell) End state: a bright streak rising into the dark sky. Global: vertical 9:16, Hollywood family adventure film look, anamorphic-style shallow depth of field, real physical textures (paper, cardboard, fabric, metal, dust, candle flame) obeying real-world physics, natural skin, warm practical light, light film grain. Original orchestral score where marked in ( ). Prohibitions: no subtitles, no on-screen text, no logos, no real space agency emblems, no flags, no blood, no injuries, no extra children cloned into the frame, no adult-like face on the boy, no limb distortion, prohibit rigid cutting, prohibit objects appearing out of thin air.",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "value": "CHARACTER_IMAGE_JOB_ID",
+      "role": "image"
+     },
+     {
+      "value": "7c53458d-43da-4e86-ba6a-e2923543d0d8",
+      "role": "image"
+     }
+    ]
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "auto",
+    "prompt": "References: @Image 1 defines the little boy's face, hair and his astronaut suit (child-size white astronaut suit with soft quilted panels and orange trim, a round chest patch showing a red five-point Vietnamese star lantern, chunky white moon boots, small white helmet with a clear bubble visor). Do not use the image background. @Image 2 defines only his face; do not use its clothing or background. Character: a real Vietnamese boy about 3 years old, round face, chubby cheeks, short spiky black hair with shaved sides, small button nose, retaining real fine pores and skin texture. Keep his face identical to @Image 1 and @Image 2 in every shot. Prop: a small red paper five-point star lantern (đèn ông sao) on a bamboo stick with a tiny real candle flame inside. [Summary] Part 2 of 4: the toddler astronaut in the white suit from @Image 1 flies through space toward the dark moon. [0-7s] Inside a small cozy capsule cockpit, the boy sits strapped into a padded seat, his chubby cheeks wobbling from the acceleration, both hands gripping the armrests. Through the porthole, the golden lights of the city shrink and the rocket pierces the clouds. <Engine rumble, rattling seat> End state: clouds rushing past the window. [7-15s] The engine cuts off. Silence. A small round mooncake floats up out of his suit pocket and the red star lantern drifts in the air, its candle flame forming a small round glowing ball in zero gravity. The boy unbuckles and does one slow somersault, giggling. <Toddler giggles> (Soft music-box melody) End state: the boy floating upside down next to the mooncake. [15-23s] He presses his face to the porthole: the round blue Earth below with clusters of city lights. He lifts his star lantern up to the glass as if greeting Earth. (Warm strings) End state: the lantern glowing against the view of Earth. [23-30s] Ahead, the moon appears enormous but grey and completely dark. The boy tilts his head curiously and pushes the small control stick toward it. (A long low held note) End state: the dark moon filling the window. Global: vertical 9:16, Hollywood family adventure film look, anamorphic-style shallow depth of field, real physical textures (paper, cardboard, fabric, metal, dust, candle flame) obeying real-world physics, natural skin, warm practical light, light film grain. Original orchestral score where marked in ( ). Prohibitions: no subtitles, no on-screen text, no logos, no real space agency emblems, no flags, no blood, no injuries, no extra children cloned into the frame, no adult-like face on the boy, no limb distortion, prohibit rigid cutting, prohibit objects appearing out of thin air.",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "value": "CHARACTER_IMAGE_JOB_ID",
+      "role": "image"
+     },
+     {
+      "value": "7c53458d-43da-4e86-ba6a-e2923543d0d8",
+      "role": "image"
+     }
+    ]
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "auto",
+    "prompt": "References: @Image 1 defines the little boy's face, hair and his astronaut suit (child-size white astronaut suit with soft quilted panels and orange trim, a round chest patch showing a red five-point Vietnamese star lantern, chunky white moon boots, small white helmet with a clear bubble visor). Do not use the image background. @Image 2 defines only his face; do not use its clothing or background. Character: a real Vietnamese boy about 3 years old, round face, chubby cheeks, short spiky black hair with shaved sides, small button nose, retaining real fine pores and skin texture. Keep his face identical to @Image 1 and @Image 2 in every shot. Prop: a small red paper five-point star lantern (đèn ông sao) on a bamboo stick with a tiny real candle flame inside. [Summary] Part 3 of 4: on the dark moon the toddler astronaut from @Image 1 discovers the moon is a giant lantern whose wick went out, and relights it with his tiny star lantern. [0-7s] The small white rocket lands softly; grey moon dust rises slowly and hangs in the air. The boy climbs down the ladder and bounces forward in big slow low-gravity hops, leaving small boot prints in the dust. <Soft thump, breathing inside the helmet> End state: a trail of tiny boot prints. [7-14s] He stops at the rim of a huge crater. At the bottom stands a giant burnt-out lantern wick as thick as a tree trunk, its tip charred black; the crater walls are thin translucent rice-paper with a faint pale glow, as if he is standing inside a giant paper lantern. <Whispering cosmic wind> (Tense strings) End state: the boy small at the crater rim. [14-18s] Pause. He looks at the tiny candle flame in his star lantern, then up at the giant wick, then nods once firmly. Complete silence except a soft heartbeat. End state: close-up of his determined face behind the visor. [18-25s] Climax. He reaches up and touches the star lantern to the giant wick. A tiny spark jumps across, the wick bursts into a huge warm golden flame, golden light floods the crater and shines through the paper-thin walls, and the whole moon lights up from within like a gigantic lantern. <Whoosh of flame catching> (Full choir swells) End state: blazing golden light everywhere. [25-30s] The boy stands in the golden glow, the moonlight reflected in his visor, raising both arms. His star lantern no longer has a candle but glows softly in the moonlight. <Wind chimes tinkling> End state: the boy silhouetted against the glowing moon surface. Global: vertical 9:16, Hollywood family adventure film look, anamorphic-style shallow depth of field, real physical textures (paper, cardboard, fabric, metal, dust, candle flame) obeying real-world physics, natural skin, warm practical light, light film grain. Original orchestral score where marked in ( ). Prohibitions: no subtitles, no on-screen text, no logos, no real space agency emblems, no flags, no blood, no injuries, no extra children cloned into the frame, no adult-like face on the boy, no limb distortion, prohibit rigid cutting, prohibit objects appearing out of thin air.",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "value": "CHARACTER_IMAGE_JOB_ID",
+      "role": "image"
+     },
+     {
+      "value": "7c53458d-43da-4e86-ba6a-e2923543d0d8",
+      "role": "image"
+     }
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "auto",
+    "prompt": "References: @Image 1 defines the little boy's face, hair and his astronaut suit (child-size white astronaut suit with soft quilted panels and orange trim, a round chest patch showing a red five-point Vietnamese star lantern, chunky white moon boots, small white helmet with a clear bubble visor). Do not use the image background. @Image 2 defines only his face; do not use its clothing or background. Character: a real Vietnamese boy about 3 years old, round face, chubby cheeks, short spiky black hair with shaved sides, small button nose, retaining real fine pores and skin texture. Keep his face identical to @Image 1 and @Image 2 in every shot. Prop: a small red paper five-point star lantern (đèn ông sao) on a bamboo stick with a tiny real candle flame inside. [Summary] Part 4 of 4: back in the Saigon alley the moon shines again, the toddler astronaut from @Image 1 lands home and the family celebrates Mid-Autumn. [0-8s] The Saigon alley: the full moon blazes back to life and golden light pours over the corrugated rooftops. The children cheer and raise their lanterns high; a red lion-dance costume leaps again. <Fast lion-dance drums, cheering> End state: lanterns raised under the bright moon. [8-16s] A red-and-white parachute drifts slowly down onto the apartment rooftop and the small white rocket touches down gently. The hatch opens, the boy steps out and pulls off his helmet, his spiky hair standing straight up. His mother and father run over and hug him tightly. The mother says in Southern Vietnamese: {Con trai của mẹ giỏi quá!} End state: the family hugging. [16-24s] On the small balcony, the mother hands the boy a round mooncake. The father places a new small candle into the boy's red star lantern and lights it; the little flame flickers again. (Warm gentle melody) End state: the lantern glowing beside the boy. [24-30s] Final image. The boy bites the round mooncake into a crescent-moon shape, holds it up beside the full moon in the sky, closes one eye to line them up, then turns to the camera with a big toothy smile. He says: {Trăng của con!} (Music resolves) End state: the boy smiling with the crescent mooncake and the full moon behind him. Global: vertical 9:16, Hollywood family adventure film look, anamorphic-style shallow depth of field, real physical textures (paper, cardboard, fabric, metal, dust, candle flame) obeying real-world physics, natural skin, warm practical light, light film grain. Original orchestral score where marked in ( ). Prohibitions: no subtitles, no on-screen text, no logos, no real space agency emblems, no flags, no blood, no injuries, no extra children cloned into the frame, no adult-like face on the boy, no limb distortion, prohibit rigid cutting, prohibit objects appearing out of thin air.",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "9:16",
+    "medias": [
+     {
+      "value": "CHARACTER_IMAGE_JOB_ID",
+      "role": "image"
+     },
+     {
+      "value": "7c53458d-43da-4e86-ba6a-e2923543d0d8",
+      "role": "image"
+     }
+    ]
+   }
+  }
+ ]
+}
